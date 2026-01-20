@@ -24,5 +24,5 @@ function saldoRankeadas(vitorias, derrotas) {
 
 console.log(
   `O Herói tem de saldo ${saldoVitorias} vitórias e está no nível de 
-  ${nivel}`,
+  ${nivel}`
 );
